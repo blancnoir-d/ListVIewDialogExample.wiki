@@ -13,8 +13,11 @@ annotationProcessor 'com.jakewharton:butterknife-compiler:8.8.1'
 @BindView(R.id.bt_main_show_dialog)
 Button btMainShowDialog;`
 ~~~
-
-## 4.이벤트 
+## 4. onCreate안에 아래 바인딩 함수 
+~~~
+ButterKnife.bind(this);
+~~~
+## 5. 이벤트 
 ~~~
  btMainShowDialog.setOnClickListener(new View.OnClickListener() {
             @Override
